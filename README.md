@@ -1,5 +1,11 @@
 # Sunny Patch — a cozy gardening game
 
+![make.fun bounty](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
+![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Luk61/--sunny-patch-gardening-game/rank.svg)
+![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Luk61/--sunny-patch-gardening-game/reward.svg)
+
+Made for the make.fun bounty [Make the best gardening game](https://make.fun/bounty/best-gardening-game-20261201-2200).
+
 A complete, original gardening game that plays offline in a desktop browser
 from its own files. Plant seeds in six beds, water them with the watering
 can, pull weeds, shoo aphids, and harvest before the 14-day spring season
